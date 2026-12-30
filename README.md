@@ -22,11 +22,16 @@ I'm a Computer Engineering graduate from Somaiya Vidyavihar University, passiona
   <img src="logos/bootstrap.svg" alt="Bootstrap" height="44">
   <img src="logos/nodejs.svg" alt="Node.js" height="44">
   <img src="logos/express.svg" alt="Express.js" height="44">
+  <img src="logos/python.svg" alt="Python" height="44">
+  <img src="logos/java.svg" alt="Java" height="44">
+  <img src="logos/cplusplus.svg" alt="C++" height="44">
+  <img src="logos/c.svg" alt="C" height="44">
   <img src="logos/mongodb.svg" alt="MongoDB" height="44">
   <img src="logos/mysql.svg" alt="MySQL" height="44">
   <img src="logos/postgresql.svg" alt="PostgreSQL" height="44">
   <img src="logos/git.svg" alt="Git" height="44">
   <img src="logos/github.svg" alt="GitHub" height="44">
+  <img src="logos/docker.svg" alt="Docker" height="44">
   <img src="logos/postman.svg" alt="Postman" height="44">
   <img src="logos/vscode.svg" alt="VS Code" height="44">
   <img src="logos/figma.svg" alt="Figma" height="44">
