@@ -36,4 +36,4 @@ I'm continuously learning, improving my development skills, and exploring better
 
 📍 Mumbai, India  
 📧 atharvav172@gmail.com  
-💼 [LinkedIn](YOUR_LINKEDIN_URL)
+💼 [LinkedIn](https://www.linkedin.com/in/atharva-vedpathak-32b870268/)
